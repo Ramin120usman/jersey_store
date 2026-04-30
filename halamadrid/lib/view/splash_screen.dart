@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'dart:async';
-import 'package:halamadrid/service/login_screen.dart';
+import 'package:halamadrid/view/login/login_screen.dart';
 
 
 class SplashScreen extends StatefulWidget {
@@ -28,11 +28,13 @@ class _SplashScreenState extends State<SplashScreen> {
     return Scaffold(
       body: SizedBox.expand( 
         child: Image.asset(
-          'assets/images/vini.PNG',
+          'assets/images/madrid.PNG',
           fit: BoxFit.cover, 
         ),
       ),
     );
   }
 }
+
+
 

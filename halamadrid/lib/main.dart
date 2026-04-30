@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 import 'package:halamadrid/view/splash_screen.dart';
 
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
 
-void main() {
-  runApp( MyApp());
+  await Hive.initFlutter();
+  await Hive.openBox('cartBox');
+
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
